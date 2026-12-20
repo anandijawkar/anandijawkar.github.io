@@ -286,7 +286,7 @@ mark {
   grid-template-columns: 1.1fr 1fr;
   align-items: center;
   gap: 40px;
-  padding: 120px clamp(20px, 5vw, 72px) 90px;
+  padding: 120px clamp(20px, 5vw, 72px) 140px;
   max-width: 1440px;
   margin-inline: auto;
 }
