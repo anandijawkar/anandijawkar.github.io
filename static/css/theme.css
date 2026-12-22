@@ -450,7 +450,8 @@ mark {
   z-index: 1;
 }
 
-.record.is-paused { animation-play-state: paused; }
+.record.is-paused,
+.record.is-paused .record-label { animation-play-state: paused; }
 
 .record-label {
   position: absolute;
@@ -459,6 +460,7 @@ mark {
   background-size: cover;
   background-position: center 22%;
   box-shadow: 0 0 0 5px var(--accent), 0 0 0 7px var(--ink);
+  animation: spin 6s linear infinite reverse;
 }
 
 .record-hole {
